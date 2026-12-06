@@ -1,3 +1,5 @@
+Note: Patent is held but will be moved to Open Source - no claims will be made on those using this technology.
+
 # Exochronometer
 
 Native SwiftUI implementation of [exochronometer](https://github.com/alchemicAV/exochronometer) —
